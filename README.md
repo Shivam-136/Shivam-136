@@ -96,9 +96,10 @@ I'm Shivam — a **Full Stack Developer** who enjoys turning ideas into real, wo
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| **[Nexa – Voice Assistant](https://github.com/Shivam-136/Nexa.VoiceAssistant-V1-Frontend)** | Voice-assistant web app frontend. Add: what commands it supports + live demo link. | JavaScript · React |
-| **[CineView](https://github.com/Shivam-136/CINEVIEW-Frontend)** | Movie discovery app to browse and explore films. Add: API used + live demo link. | JavaScript · React |
-| **[Backend Projects](https://github.com/Shivam-136/BACKEND)** | REST APIs and server-side work with auth and database integration. | Node.js · Express · MongoDB |
+| **[Nexa 2.0](https://github.com/Shivam-136/nexa-2.0)** | Full-stack version of the Nexa voice assistant, with separate frontend and backend. | JavaScript · React · Node.js |
+| **[Nexa – Voice Assistant V1](https://github.com/Shivam-136/Nexa.VoiceAssistant-V1-Frontend)** | Voice-assistant web app frontend. | JavaScript · React |
+| **[CineView](https://github.com/Shivam-136/CINEVIEW-Frontend)** | Movie discovery app to browse and explore films. | JavaScript · React |
+| **[Backend – Sheryians Cohort 3.0](https://github.com/Shivam-136/BACKEND-Sheryians-cohort-3.0)** | REST APIs, JWT auth, Employees & Product CRUD, file uploads (Multer), email (Nodemailer) and real-time features with WebSockets. | Node.js · Express · MongoDB |
 | **[Redux Toolkit Practice](https://github.com/Shivam-136/Redux.Toolkit-Learning)** | Hands-on state-management exercises using Redux Toolkit. | React · Redux |
 
 </div>
